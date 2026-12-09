@@ -2,7 +2,7 @@ module github.com/palantir/witchcraft-go-router
 
 go 1.27.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/gorilla/mux v1.8.1
